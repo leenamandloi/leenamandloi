@@ -1,14 +1,7 @@
 <!-- ================= HEADER ================= -->
-<h3 align="center">Hey there! I'm</h3>
-<h1 align="center">✨ Leena Mandloi ✨</h1>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Aspiring%20Software%20Engineer-7A3E5C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Java%20Developer-8A9A5B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Tech%20Enthusiast-7A3E5C?style=for-the-badge" />
+  <img src="https://raw.githubusercontent.com/leenamandloi/leenamandloi/main/assets/banner.png" alt="Leena Mandloi - Aspiring Software Engineer, Java Developer, Tech Enthusiast" width="100%" />
 </p>
-
-<p align="center"><i>Curious mind, creative coder, and lifelong learner. ✦</i></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=7A3E5C&center=true&vCenter=true&width=700&lines=Learning+Java+and+DSA;Exploring+Full+Stack+Development;Building+Projects+and+Growing+Every+Day" alt="Typing SVG" />
@@ -83,7 +76,7 @@
   <a href="https://github.com/leenamandloi">
     <img src="https://img.shields.io/badge/GitHub-7A3E5C?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+  <a href="https://www.linkedin.com/in/leena-mandloi-ba8511237">
     <img src="https://img.shields.io/badge/LinkedIn-8A9A5B?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
