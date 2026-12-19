@@ -4,11 +4,7 @@
 
 *Curious mind, creative coder, and lifelong learner.*
 
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1000&color=75465E&center=true&vCenter=true&width=650&lines=Learning+Java+and+DSA;Exploring+Full+Stack+Development;Building+Projects+and+Growing+Every+Day" alt="Typing SVG" />
-</p>
-
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1000&color=75465E&center=true&vCenter=true&width=650&lines=Learning+Java+and+DSA;Exploring+Full+Stack+Development;Building+Projects+and+Growing+Every+Day](https://readme-typing-svg.demolab.com?font=Georgia\&size=21\&duration=3000\&pause=1000\&color=75465E\&center=true\&vCenter=true\&width=650\&lines=Learning+Java+and+DSA;Exploring+Full+Stack+Development;Building+Projects+and+Growing+Every+Day)" alt="Typing SVG" /> \</p>
 
 ---
 
@@ -27,23 +23,27 @@
 
 ### Programming Languages
 
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,js" />
-</p>
-
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,cpp,js](https://skillicons.dev/icons?i=java,cpp,js)" alt="Java, C++, JavaScript" />
+\</p>
 
 ### Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap,tailwind)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap,tailwind)" alt="HTML, CSS, React, Next.js, Bootstrap, Tailwind CSS" />
+\</p>
 
 ### Backend & Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,mongodb,mysql,firebase](https://skillicons.dev/icons?i=nodejs,mongodb,mysql,firebase)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,mongodb,mysql,firebase](https://skillicons.dev/icons?i=nodejs,mongodb,mysql,firebase)" alt="Node.js, MongoDB, MySQL, Firebase" />
+\</p>
 
 ### Tools & Platforms
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel)" alt="Git, GitHub, VS Code, Postman, Figma, Vercel" />
+\</p>
 
 ---
 
@@ -71,7 +71,10 @@
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=leenamandloi&show_icons=true&theme=default&title_color=75465E&icon_color=A3B86B&text_color=59364D&bg_color=F5F0DC&hide_border=true](https://github-readme-stats.vercel.app/api?username=leenamandloi\&show_icons=true\&theme=default\&title_color=75465E\&icon_color=A3B86B\&text_color=59364D\&bg_color=F5F0DC\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=leenamandloi&layout=compact&theme=default&title_color=75465E&text_color=59364D&bg_color=F5F0DC&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=leenamandloi\&layout=compact\&theme=default\&title_color=75465E\&text_color=59364D\&bg_color=F5F0DC\&hide_border=true)" height="165"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=leenamandloi&show_icons=true&title_color=75465E&icon_color=A3B86B&text_color=59364D&bg_color=F5F0DC&hide_border=true](https://github-readme-stats.vercel.app/api?username=leenamandloi\&show_icons=true\&title_color=75465E\&icon_color=A3B86B\&text_color=59364D\&bg_color=F5F0DC\&hide_border=true)" alt="GitHub Stats" height="165" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=leenamandloi&layout=compact&title_color=75465E&text_color=59364D&bg_color=F5F0DC&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=leenamandloi\&layout=compact\&title_color=75465E\&text_color=59364D\&bg_color=F5F0DC\&hide_border=true)" alt="Top Languages" height="165" />
+\</p>
 
 ---
 
@@ -85,6 +88,12 @@
 
 ## 🤝 Let's Connect
 
-\<p align="center">   \<a href="[https://github.com/leenamandloi](https://github.com/leenamandloi)">     \<img src="[https://img.shields.io/badge/GitHub-75465E?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-75465E?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-A3B86B?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-A3B86B?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/leenamandloi](https://github.com/leenamandloi)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-75465E?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-75465E?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+\</p>
 
-\<p align="center">   \<b>Learn. Build. Improve. Repeat. 🌱\</b> \</p>
+\<p align="center">
+&#x20; \<b>Learn. Build. Improve. Repeat. 🌱\</b>
+\</p>
