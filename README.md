@@ -1,7 +1,9 @@
 <!-- ================= HEADER ================= -->
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/leenamandloi/leenamandloi/main/assets/banner.png" alt="Leena Mandloi - Aspiring Software Engineer, Java Developer, Tech Enthusiast" width="100%" />
+  <img src="./assets/banner.png" width="100%" alt="Leena Mandloi - Developer Profile Banner" />
 </p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=7A3E5C&center=true&vCenter=true&width=700&lines=Learning+Java+and+DSA;Exploring+Full+Stack+Development;Building+Projects+and+Growing+Every+Day" alt="Typing SVG" />
