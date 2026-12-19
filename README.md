@@ -4,9 +4,11 @@
 
 *Curious mind, creative coder, and lifelong learner.*
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1000&color=75465E&center=true&vCenter=true&width=650&lines=Learning+Java+and+DSA;Exploring+Full+Stack+Development;Building+Projects+and+Growing+Every+Day](https://readme-typing-svg.demolab.com?font=Georgia\&size=21\&duration=3000\&pause=1000\&color=75465E\&center=true\&vCenter=true\&width=650\&lines=Learning+Java+and+DSA;Exploring+Full+Stack+Development;Building+Projects+and+Growing+Every+Day)" />
-\</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1000&color=75465E&center=true&vCenter=true&width=650&lines=Learning+Java+and+DSA;Exploring+Full+Stack+Development;Building+Projects+and+Growing+Every+Day" alt="Typing SVG" />
+</p>
+
 
 ---
 
@@ -25,7 +27,11 @@
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,cpp,js](https://skillicons.dev/icons?i=java,cpp,js)" /> \</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,js" />
+</p>
+
 
 ### Frontend Development
 
